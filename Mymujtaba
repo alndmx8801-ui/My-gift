@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <title>هدية خاصة</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Arial', sans-serif;
+            text-align: center;
+            background: linear-gradient(to right, #ff7e5f, #feb47b);
+            color: white;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        h1 {
+            font-size: 50px;
+            animation: pulse 2s infinite;
+        }
+
+        p {
+            font-size: 24px;
+            margin-top: 20px;
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+            100% { transform: scale(1); }
+        }
+
+        a.button {
+            display: inline-block;
+            margin-top: 40px;
+            padding: 15px 30px;
+            background-color: #ff4757;
+            color: white;
+            text-decoration: none;
+            border-radius: 10px;
+            font-size: 20px;
+            transition: 0.3s;
+        }
+
+        a.button:hover {
+            background-color: #ff6b81;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>الاسطورة دانية ❤️</h1>
+    <p>هدية صغيرة من قلبي لك 💖</p>
+
+    <!-- غيّر الرابط هنا لو عندك ملف تحميل -->
+    <a class="button" href="https://example.com/theme.zip" target="_blank">
+       هاا
+    </a>
+
+</body>
+</html>
